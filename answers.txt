@@ -1,0 +1,3 @@
+Q1: Idempotent means running the same playbook again without making unnecessary changes. The second playbook run showed changed=0 for all three servers.
+Q2: Ping would fail before the raw bootstrap command because the containers did not have Python installed, which Ansible needs to run the ping module.
+Q3: The Reload nginx handler did not run because the template did not change during the second playbook run.
